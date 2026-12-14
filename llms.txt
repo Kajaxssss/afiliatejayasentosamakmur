@@ -6,4 +6,4 @@ Total dokumen: 1
 
 ## hooks
 
-- [hooks](https://afiliatejayasentosamakmur.vercel.app/raw/md/hooks/hooks.md): Kategori `hooks` (`md/hooks/hooks.md`)
+- [Hooks](https://afiliatejayasentosamakmur.vercel.app/raw/md/hooks/hooks.md): Kategori `hooks` (`md/hooks/hooks.md`)
