@@ -1,0 +1,9 @@
+# Voiceover Referensi — AI Knowledge Base
+
+> Kumpulan referensi perancangan voiceover dalam format Markdown dari repository `Kajaxssss/afiliatejayasentosamakmur` (branch `main`).
+
+Total dokumen: 1
+
+## hooks
+
+- [hooks](https://afiliatejayasentosamakmur.vercel.app/raw/md/hooks/hooks.md): Kategori `hooks` (`md/hooks/hooks.md`)
